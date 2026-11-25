@@ -1,0 +1,20 @@
+[
+  {
+    "status": "CANCELLED",
+    "orders": 20,
+    "without_loaders": 91,
+    "with_loaders": 4
+  },
+  {
+    "status": "READY",
+    "orders": 20,
+    "without_loaders": 91,
+    "with_loaders": 4
+  },
+  {
+    "status": "ALL",
+    "orders": 100,
+    "without_loaders": 451,
+    "with_loaders": 4
+  }
+]

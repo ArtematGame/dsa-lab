@@ -1,0 +1,4 @@
+status,orders,without_loaders,with_loaders
+CANCELLED,20,91,4
+READY,20,91,4
+ALL,100,451,4

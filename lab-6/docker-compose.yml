@@ -1,0 +1,32 @@
+name: rpp-lab6
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: lab6
+      POSTGRES_PASSWORD: lab6_local
+      POSTGRES_DB: delivery
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab6 -d delivery"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+asyncpg://lab6:lab6_local@postgres:5432/delivery
+      USE_DATALOADERS: ${USE_DATALOADERS:-true}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  postgres_data:

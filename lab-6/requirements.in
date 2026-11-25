@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+strawberry-graphql
+SQLAlchemy>=2.0,<2.1
+asyncpg
+httpx
+websockets

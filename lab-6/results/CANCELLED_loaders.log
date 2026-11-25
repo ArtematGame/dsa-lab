@@ -1,0 +1,25 @@
+2026-11-25 13:08:23,133 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:23,135 INFO sqlalchemy.engine.Engine SELECT orders.id, orders.restaurant_id, orders.customer_name, orders.delivery_address, orders.status, orders.cancel_reason, orders.total, orders.created_at 
+FROM orders 
+WHERE orders.status = $1::orderstatus ORDER BY orders.created_at DESC, orders.id DESC
+2026-11-25 13:08:23,136 INFO sqlalchemy.engine.Engine [generated in 0.00022s] ('CANCELLED',)
+2026-11-25 13:08:23,152 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:23,155 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:23,156 INFO sqlalchemy.engine.Engine SELECT restaurants.id, restaurants.name, restaurants.address 
+FROM restaurants 
+WHERE restaurants.id IN ($1::INTEGER, $2::INTEGER, $3::INTEGER, $4::INTEGER, $5::INTEGER)
+2026-11-25 13:08:23,156 INFO sqlalchemy.engine.Engine [generated in 0.00017s] (5, 4, 3, 2, 1)
+2026-11-25 13:08:23,159 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:23,162 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:23,163 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id IN ($1::INTEGER, $2::INTEGER, $3::INTEGER, $4::INTEGER, $5::INTEGER, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::INTEGER, $10::INTEGER, $11::INTEGER, $12::INTEGER, $13::INTEGER, $14::INTEGER, $15::INTEGER, $16::INTEGER, $17::INTEGER, $18::INTEGER, $19::INTEGER, $20::INTEGER) ORDER BY order_items.id
+2026-11-25 13:08:23,163 INFO sqlalchemy.engine.Engine [generated in 0.00030s] (100, 95, 90, 85, 80, 75, 70, 65, 60, 55, 50, 45, 40, 35, 30, 25, 20, 15, 10, 5)
+2026-11-25 13:08:23,167 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:23,170 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:23,171 INFO sqlalchemy.engine.Engine SELECT dishes.id, dishes.restaurant_id, dishes.name, dishes.price 
+FROM dishes 
+WHERE dishes.id IN ($1::INTEGER, $2::INTEGER, $3::INTEGER, $4::INTEGER, $5::INTEGER, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::INTEGER, $10::INTEGER, $11::INTEGER, $12::INTEGER, $13::INTEGER, $14::INTEGER, $15::INTEGER, $16::INTEGER, $17::INTEGER, $18::INTEGER, $19::INTEGER, $20::INTEGER)
+2026-11-25 13:08:23,171 INFO sqlalchemy.engine.Engine [generated in 0.00032s] (11, 21, 31, 41, 1, 42, 43, 44, 32, 33, 22, 2, 3, 4, 12, 13, 14, 23, 24, 34)
+2026-11-25 13:08:23,172 INFO sqlalchemy.engine.Engine ROLLBACK
+INFO:     172.23.0.1:42368 - "POST /graphql HTTP/1.1" 200 OK

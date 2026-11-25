@@ -1,0 +1,547 @@
+2026-11-25 13:08:17,936 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,937 INFO sqlalchemy.engine.Engine SELECT orders.id, orders.restaurant_id, orders.customer_name, orders.delivery_address, orders.status, orders.cancel_reason, orders.total, orders.created_at 
+FROM orders 
+WHERE orders.status = $1::orderstatus ORDER BY orders.created_at DESC, orders.id DESC
+2026-11-25 13:08:17,937 INFO sqlalchemy.engine.Engine [cached since 0.3801s ago] ('READY',)
+2026-11-25 13:08:17,954 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,956 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,956 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,956 INFO sqlalchemy.engine.Engine [cached since 0.3764s ago] (5,)
+2026-11-25 13:08:17,956 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine [cached since 0.3536s ago] (98,)
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine [cached since 0.3775s ago] (4,)
+2026-11-25 13:08:17,957 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,958 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,958 INFO sqlalchemy.engine.Engine [cached since 0.3548s ago] (93,)
+2026-11-25 13:08:17,958 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,958 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,958 INFO sqlalchemy.engine.Engine [cached since 0.3786s ago] (3,)
+2026-11-25 13:08:17,971 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,971 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,971 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,972 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,972 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,973 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,973 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,973 INFO sqlalchemy.engine.Engine [cached since 0.3704s ago] (63,)
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine [cached since 0.3943s ago] (2,)
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,974 INFO sqlalchemy.engine.Engine [cached since 0.3714s ago] (58,)
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine [cached since 0.3963s ago] (1,)
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,976 INFO sqlalchemy.engine.Engine [cached since 0.3734s ago] (53,)
+2026-11-25 13:08:17,987 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,987 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine [cached since 0.408s ago] (2,)
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine [cached since 0.3852s ago] (88,)
+2026-11-25 13:08:17,988 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine [cached since 0.3856s ago] (83,)
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine [cached since 0.4094s ago] (5,)
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,989 INFO sqlalchemy.engine.Engine [cached since 0.3864s ago] (78,)
+2026-11-25 13:08:17,990 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,990 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,990 INFO sqlalchemy.engine.Engine [cached since 0.4101s ago] (1,)
+2026-11-25 13:08:17,990 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,990 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,991 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,991 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,991 INFO sqlalchemy.engine.Engine [cached since 0.4117s ago] (4,)
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine [cached since 0.3889s ago] (68,)
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,992 INFO sqlalchemy.engine.Engine [cached since 0.4127s ago] (3,)
+2026-11-25 13:08:17,993 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,993 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,993 INFO sqlalchemy.engine.Engine [cached since 0.3898s ago] (73,)
+2026-11-25 13:08:17,993 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,993 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,994 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,994 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,994 INFO sqlalchemy.engine.Engine [cached since 0.4141s ago] (5,)
+2026-11-25 13:08:17,995 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,996 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,996 INFO sqlalchemy.engine.Engine [cached since 0.3928s ago] (48,)
+2026-11-25 13:08:17,996 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,996 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:17,996 INFO sqlalchemy.engine.Engine [cached since 0.4167s ago] (4,)
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine [cached since 0.3682s ago] (1,)
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:17,998 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:17,999 INFO sqlalchemy.engine.Engine [cached since 0.3956s ago] (43,)
+2026-11-25 13:08:18,000 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,000 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,000 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,001 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,002 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,002 INFO sqlalchemy.engine.Engine [cached since 0.3719s ago] (11,)
+2026-11-25 13:08:18,002 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,002 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,002 INFO sqlalchemy.engine.Engine [cached since 0.3724s ago] (12,)
+2026-11-25 13:08:18,003 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,003 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,003 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,003 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,004 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine [cached since 0.4021s ago] (33,)
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,005 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine [cached since 0.426s ago] (1,)
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,006 INFO sqlalchemy.engine.Engine [cached since 0.4032s ago] (28,)
+2026-11-25 13:08:18,007 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,007 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,007 INFO sqlalchemy.engine.Engine [cached since 0.3772s ago] (21,)
+2026-11-25 13:08:18,007 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,007 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine [cached since 0.3777s ago] (22,)
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine [cached since 0.3782s ago] (23,)
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,008 INFO sqlalchemy.engine.Engine [cached since 0.3787s ago] (24,)
+2026-11-25 13:08:18,009 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine [cached since 0.38s ago] (11,)
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine [cached since 0.3805s ago] (12,)
+2026-11-25 13:08:18,010 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,011 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,011 INFO sqlalchemy.engine.Engine [cached since 0.3811s ago] (13,)
+2026-11-25 13:08:18,011 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,012 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,012 INFO sqlalchemy.engine.Engine [cached since 0.4321s ago] (3,)
+2026-11-25 13:08:18,012 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,012 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,012 INFO sqlalchemy.engine.Engine [cached since 0.4091s ago] (13,)
+2026-11-25 13:08:18,013 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,014 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,014 INFO sqlalchemy.engine.Engine [cached since 0.3838s ago] (41,)
+2026-11-25 13:08:18,015 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,015 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,017 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,018 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,018 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine [cached since 0.3891s ago] (31,)
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,019 INFO sqlalchemy.engine.Engine [cached since 0.3895s ago] (32,)
+2026-11-25 13:08:18,020 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,020 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,020 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,021 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,021 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,021 INFO sqlalchemy.engine.Engine [cached since 0.3916s ago] (11,)
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine [cached since 0.3923s ago] (31,)
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,022 INFO sqlalchemy.engine.Engine [cached since 0.4428s ago] (3,)
+2026-11-25 13:08:18,023 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine [cached since 0.3944s ago] (22,)
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,024 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,025 INFO sqlalchemy.engine.Engine [cached since 0.3947s ago] (23,)
+2026-11-25 13:08:18,025 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,025 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,025 INFO sqlalchemy.engine.Engine [cached since 0.4219s ago] (38,)
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine [cached since 0.4463s ago] (2,)
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,026 INFO sqlalchemy.engine.Engine [cached since 0.4467s ago] (5,)
+2026-11-25 13:08:18,027 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,027 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,027 INFO sqlalchemy.engine.Engine [cached since 0.3977s ago] (21,)
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine [cached since 0.4251s ago] (23,)
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,028 INFO sqlalchemy.engine.Engine [cached since 0.4488s ago] (4,)
+2026-11-25 13:08:18,029 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,029 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,029 INFO sqlalchemy.engine.Engine [cached since 0.4258s ago] (18,)
+2026-11-25 13:08:18,030 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,030 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,030 INFO sqlalchemy.engine.Engine [cached since 0.4001s ago] (1,)
+2026-11-25 13:08:18,031 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,031 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,031 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,032 INFO sqlalchemy.engine.Engine [cached since 0.4528s ago] (1,)
+2026-11-25 13:08:18,033 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,033 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine [cached since 0.4038s ago] (42,)
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine [cached since 0.4043s ago] (43,)
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,034 INFO sqlalchemy.engine.Engine [cached since 0.4046s ago] (44,)
+2026-11-25 13:08:18,035 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine [cached since 0.4062s ago] (1,)
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,036 INFO sqlalchemy.engine.Engine [cached since 0.4067s ago] (2,)
+2026-11-25 13:08:18,037 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,037 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,037 INFO sqlalchemy.engine.Engine [cached since 0.4072s ago] (41,)
+2026-11-25 13:08:18,038 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,038 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,038 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,038 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,038 INFO sqlalchemy.engine.Engine [cached since 0.4352s ago] (3,)
+2026-11-25 13:08:18,039 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,039 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,039 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,039 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine [cached since 0.4097s ago] (31,)
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine [cached since 0.4102s ago] (32,)
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine [cached since 0.4105s ago] (33,)
+2026-11-25 13:08:18,040 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,041 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,041 INFO sqlalchemy.engine.Engine [cached since 0.4108s ago] (34,)
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine [cached since 0.4125s ago] (33,)
+2026-11-25 13:08:18,042 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,043 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,043 INFO sqlalchemy.engine.Engine [cached since 0.4129s ago] (41,)
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine [cached since 0.4141s ago] (31,)
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,044 INFO sqlalchemy.engine.Engine [cached since 0.4145s ago] (32,)
+2026-11-25 13:08:18,045 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,045 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,045 INFO sqlalchemy.engine.Engine [cached since 0.4149s ago] (21,)
+2026-11-25 13:08:18,045 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,045 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,046 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,046 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine [cached since 0.4171s ago] (2,)
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine [cached since 0.4175s ago] (3,)
+2026-11-25 13:08:18,047 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,048 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,048 INFO sqlalchemy.engine.Engine [cached since 0.4178s ago] (4,)
+2026-11-25 13:08:18,048 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,048 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,049 INFO sqlalchemy.engine.Engine [cached since 0.4188s ago] (41,)
+2026-11-25 13:08:18,049 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,049 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,049 INFO sqlalchemy.engine.Engine [cached since 0.4192s ago] (42,)
+2026-11-25 13:08:18,050 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,050 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine [cached since 0.4214s ago] (42,)
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,051 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,052 INFO sqlalchemy.engine.Engine [cached since 0.4217s ago] (21,)
+2026-11-25 13:08:18,052 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,052 INFO sqlalchemy.engine.Engine SELECT restaurants.id AS restaurants_id, restaurants.name AS restaurants_name, restaurants.address AS restaurants_address 
+FROM restaurants 
+WHERE restaurants.id = $1::INTEGER
+2026-11-25 13:08:18,052 INFO sqlalchemy.engine.Engine [cached since 0.4722s ago] (2,)
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine [cached since 0.4233s ago] (43,)
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine SELECT order_items.id, order_items.order_id, order_items.dish_id, order_items.quantity, order_items.price 
+FROM order_items 
+WHERE order_items.order_id = $1::INTEGER ORDER BY order_items.id
+2026-11-25 13:08:18,053 INFO sqlalchemy.engine.Engine [cached since 0.4505s ago] (8,)
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine [cached since 0.4249s ago] (1,)
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine [cached since 0.4253s ago] (2,)
+2026-11-25 13:08:18,055 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine [cached since 0.4258s ago] (3,)
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,056 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,057 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,057 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,057 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,057 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,057 INFO sqlalchemy.engine.Engine [cached since 0.4276s ago] (22,)
+2026-11-25 13:08:18,058 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,058 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,059 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,060 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,060 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,060 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,060 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,061 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,065 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,065 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,065 INFO sqlalchemy.engine.Engine [cached since 0.4355s ago] (11,)
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine [cached since 0.436s ago] (12,)
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,066 INFO sqlalchemy.engine.Engine [cached since 0.4366s ago] (13,)
+2026-11-25 13:08:18,067 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-11-25 13:08:18,067 INFO sqlalchemy.engine.Engine SELECT dishes.id AS dishes_id, dishes.restaurant_id AS dishes_restaurant_id, dishes.name AS dishes_name, dishes.price AS dishes_price 
+FROM dishes 
+WHERE dishes.id = $1::INTEGER
+2026-11-25 13:08:18,067 INFO sqlalchemy.engine.Engine [cached since 0.4371s ago] (14,)
+2026-11-25 13:08:18,068 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,068 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,068 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-11-25 13:08:18,069 INFO sqlalchemy.engine.Engine ROLLBACK
+INFO:     172.23.0.1:55980 - "POST /graphql HTTP/1.1" 200 OK

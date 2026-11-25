@@ -1,0 +1,2860 @@
+{
+  "query": "query A($status: OrderStatus) {\n  orders(status: $status) {\n    id status total customerName\n    restaurant { name }\n    items { quantity price dish { name } }\n  }\n}",
+  "variables": {},
+  "response": {
+    "data": {
+      "orders": [
+        {
+          "id": "100",
+          "status": "CANCELLED",
+          "total": "2955.00",
+          "customerName": "Клиент 100",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "310.50",
+              "dish": {
+                "name": "Блюдо 5.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "99",
+          "status": "DELIVERED",
+          "total": "1713.00",
+          "customerName": "Клиент 99",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "98",
+          "status": "READY",
+          "total": "826.50",
+          "customerName": "Клиент 98",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "97",
+          "status": "ACCEPTED",
+          "total": "265.50",
+          "customerName": "Клиент 97",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "96",
+          "status": "CREATED",
+          "total": "2955.00",
+          "customerName": "Клиент 96",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "310.50",
+              "dish": {
+                "name": "Блюдо 5.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "95",
+          "status": "CANCELLED",
+          "total": "1593.00",
+          "customerName": "Клиент 95",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "94",
+          "status": "DELIVERED",
+          "total": "766.50",
+          "customerName": "Клиент 94",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "93",
+          "status": "READY",
+          "total": "245.50",
+          "customerName": "Клиент 93",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "92",
+          "status": "ACCEPTED",
+          "total": "2755.00",
+          "customerName": "Клиент 92",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "290.50",
+              "dish": {
+                "name": "Блюдо 4.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "91",
+          "status": "CREATED",
+          "total": "1593.00",
+          "customerName": "Клиент 91",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "90",
+          "status": "CANCELLED",
+          "total": "706.50",
+          "customerName": "Клиент 90",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "89",
+          "status": "DELIVERED",
+          "total": "225.50",
+          "customerName": "Клиент 89",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "88",
+          "status": "READY",
+          "total": "2555.00",
+          "customerName": "Клиент 88",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "270.50",
+              "dish": {
+                "name": "Блюдо 3.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "87",
+          "status": "ACCEPTED",
+          "total": "1473.00",
+          "customerName": "Клиент 87",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "86",
+          "status": "CREATED",
+          "total": "706.50",
+          "customerName": "Клиент 86",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "85",
+          "status": "CANCELLED",
+          "total": "205.50",
+          "customerName": "Клиент 85",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "84",
+          "status": "DELIVERED",
+          "total": "2355.00",
+          "customerName": "Клиент 84",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "250.50",
+              "dish": {
+                "name": "Блюдо 2.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "83",
+          "status": "READY",
+          "total": "1353.00",
+          "customerName": "Клиент 83",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "82",
+          "status": "ACCEPTED",
+          "total": "646.50",
+          "customerName": "Клиент 82",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "81",
+          "status": "CREATED",
+          "total": "205.50",
+          "customerName": "Клиент 81",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "80",
+          "status": "CANCELLED",
+          "total": "2155.00",
+          "customerName": "Клиент 80",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "230.50",
+              "dish": {
+                "name": "Блюдо 1.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "79",
+          "status": "DELIVERED",
+          "total": "1233.00",
+          "customerName": "Клиент 79",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "78",
+          "status": "READY",
+          "total": "586.50",
+          "customerName": "Клиент 78",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "77",
+          "status": "ACCEPTED",
+          "total": "185.50",
+          "customerName": "Клиент 77",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "76",
+          "status": "CREATED",
+          "total": "2155.00",
+          "customerName": "Клиент 76",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "230.50",
+              "dish": {
+                "name": "Блюдо 1.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "75",
+          "status": "CANCELLED",
+          "total": "1713.00",
+          "customerName": "Клиент 75",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "74",
+          "status": "DELIVERED",
+          "total": "826.50",
+          "customerName": "Клиент 74",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "73",
+          "status": "READY",
+          "total": "265.50",
+          "customerName": "Клиент 73",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "72",
+          "status": "ACCEPTED",
+          "total": "2955.00",
+          "customerName": "Клиент 72",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "310.50",
+              "dish": {
+                "name": "Блюдо 5.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "71",
+          "status": "CREATED",
+          "total": "1713.00",
+          "customerName": "Клиент 71",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "70",
+          "status": "CANCELLED",
+          "total": "766.50",
+          "customerName": "Клиент 70",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "69",
+          "status": "DELIVERED",
+          "total": "245.50",
+          "customerName": "Клиент 69",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "68",
+          "status": "READY",
+          "total": "2755.00",
+          "customerName": "Клиент 68",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "290.50",
+              "dish": {
+                "name": "Блюдо 4.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "67",
+          "status": "ACCEPTED",
+          "total": "1593.00",
+          "customerName": "Клиент 67",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "66",
+          "status": "CREATED",
+          "total": "766.50",
+          "customerName": "Клиент 66",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "65",
+          "status": "CANCELLED",
+          "total": "225.50",
+          "customerName": "Клиент 65",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "64",
+          "status": "DELIVERED",
+          "total": "2555.00",
+          "customerName": "Клиент 64",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "270.50",
+              "dish": {
+                "name": "Блюдо 3.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "63",
+          "status": "READY",
+          "total": "1473.00",
+          "customerName": "Клиент 63",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "62",
+          "status": "ACCEPTED",
+          "total": "706.50",
+          "customerName": "Клиент 62",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "61",
+          "status": "CREATED",
+          "total": "225.50",
+          "customerName": "Клиент 61",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "60",
+          "status": "CANCELLED",
+          "total": "2355.00",
+          "customerName": "Клиент 60",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "250.50",
+              "dish": {
+                "name": "Блюдо 2.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "59",
+          "status": "DELIVERED",
+          "total": "1353.00",
+          "customerName": "Клиент 59",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "58",
+          "status": "READY",
+          "total": "646.50",
+          "customerName": "Клиент 58",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "57",
+          "status": "ACCEPTED",
+          "total": "205.50",
+          "customerName": "Клиент 57",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "56",
+          "status": "CREATED",
+          "total": "2355.00",
+          "customerName": "Клиент 56",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "250.50",
+              "dish": {
+                "name": "Блюдо 2.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "55",
+          "status": "CANCELLED",
+          "total": "1233.00",
+          "customerName": "Клиент 55",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "54",
+          "status": "DELIVERED",
+          "total": "586.50",
+          "customerName": "Клиент 54",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "53",
+          "status": "READY",
+          "total": "185.50",
+          "customerName": "Клиент 53",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "52",
+          "status": "ACCEPTED",
+          "total": "2155.00",
+          "customerName": "Клиент 52",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "230.50",
+              "dish": {
+                "name": "Блюдо 1.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "51",
+          "status": "CREATED",
+          "total": "1233.00",
+          "customerName": "Клиент 51",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "50",
+          "status": "CANCELLED",
+          "total": "826.50",
+          "customerName": "Клиент 50",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "49",
+          "status": "DELIVERED",
+          "total": "265.50",
+          "customerName": "Клиент 49",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "48",
+          "status": "READY",
+          "total": "2955.00",
+          "customerName": "Клиент 48",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "310.50",
+              "dish": {
+                "name": "Блюдо 5.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "47",
+          "status": "ACCEPTED",
+          "total": "1713.00",
+          "customerName": "Клиент 47",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "46",
+          "status": "CREATED",
+          "total": "826.50",
+          "customerName": "Клиент 46",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "45",
+          "status": "CANCELLED",
+          "total": "245.50",
+          "customerName": "Клиент 45",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "44",
+          "status": "DELIVERED",
+          "total": "2755.00",
+          "customerName": "Клиент 44",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "290.50",
+              "dish": {
+                "name": "Блюдо 4.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "43",
+          "status": "READY",
+          "total": "1593.00",
+          "customerName": "Клиент 43",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "42",
+          "status": "ACCEPTED",
+          "total": "766.50",
+          "customerName": "Клиент 42",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "41",
+          "status": "CREATED",
+          "total": "245.50",
+          "customerName": "Клиент 41",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "40",
+          "status": "CANCELLED",
+          "total": "2555.00",
+          "customerName": "Клиент 40",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "270.50",
+              "dish": {
+                "name": "Блюдо 3.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "39",
+          "status": "DELIVERED",
+          "total": "1473.00",
+          "customerName": "Клиент 39",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "38",
+          "status": "READY",
+          "total": "706.50",
+          "customerName": "Клиент 38",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "37",
+          "status": "ACCEPTED",
+          "total": "225.50",
+          "customerName": "Клиент 37",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "36",
+          "status": "CREATED",
+          "total": "2555.00",
+          "customerName": "Клиент 36",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "270.50",
+              "dish": {
+                "name": "Блюдо 3.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "35",
+          "status": "CANCELLED",
+          "total": "1353.00",
+          "customerName": "Клиент 35",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "34",
+          "status": "DELIVERED",
+          "total": "646.50",
+          "customerName": "Клиент 34",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "33",
+          "status": "READY",
+          "total": "205.50",
+          "customerName": "Клиент 33",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "32",
+          "status": "ACCEPTED",
+          "total": "2355.00",
+          "customerName": "Клиент 32",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "250.50",
+              "dish": {
+                "name": "Блюдо 2.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "31",
+          "status": "CREATED",
+          "total": "1353.00",
+          "customerName": "Клиент 31",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "30",
+          "status": "CANCELLED",
+          "total": "586.50",
+          "customerName": "Клиент 30",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "status": "DELIVERED",
+          "total": "185.50",
+          "customerName": "Клиент 29",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "status": "READY",
+          "total": "2155.00",
+          "customerName": "Клиент 28",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "230.50",
+              "dish": {
+                "name": "Блюдо 1.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "27",
+          "status": "ACCEPTED",
+          "total": "1233.00",
+          "customerName": "Клиент 27",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "26",
+          "status": "CREATED",
+          "total": "586.50",
+          "customerName": "Клиент 26",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "status": "CANCELLED",
+          "total": "265.50",
+          "customerName": "Клиент 25",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "status": "DELIVERED",
+          "total": "2955.00",
+          "customerName": "Клиент 24",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "310.50",
+              "dish": {
+                "name": "Блюдо 5.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "23",
+          "status": "READY",
+          "total": "1713.00",
+          "customerName": "Клиент 23",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "295.50",
+              "dish": {
+                "name": "Блюдо 5.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "status": "ACCEPTED",
+          "total": "826.50",
+          "customerName": "Клиент 22",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "280.50",
+              "dish": {
+                "name": "Блюдо 5.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "status": "CREATED",
+          "total": "265.50",
+          "customerName": "Клиент 21",
+          "restaurant": {
+            "name": "Гриль на Ленина"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "265.50",
+              "dish": {
+                "name": "Блюдо 5.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "status": "CANCELLED",
+          "total": "2755.00",
+          "customerName": "Клиент 20",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "290.50",
+              "dish": {
+                "name": "Блюдо 4.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "status": "DELIVERED",
+          "total": "1593.00",
+          "customerName": "Клиент 19",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "18",
+          "status": "READY",
+          "total": "766.50",
+          "customerName": "Клиент 18",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "status": "ACCEPTED",
+          "total": "245.50",
+          "customerName": "Клиент 17",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "16",
+          "status": "CREATED",
+          "total": "2755.00",
+          "customerName": "Клиент 16",
+          "restaurant": {
+            "name": "Зелёная тарелка"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "245.50",
+              "dish": {
+                "name": "Блюдо 4.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "260.50",
+              "dish": {
+                "name": "Блюдо 4.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "275.50",
+              "dish": {
+                "name": "Блюдо 4.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "290.50",
+              "dish": {
+                "name": "Блюдо 4.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "status": "CANCELLED",
+          "total": "1473.00",
+          "customerName": "Клиент 15",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "14",
+          "status": "DELIVERED",
+          "total": "706.50",
+          "customerName": "Клиент 14",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "status": "READY",
+          "total": "225.50",
+          "customerName": "Клиент 13",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "status": "ACCEPTED",
+          "total": "2555.00",
+          "customerName": "Клиент 12",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "270.50",
+              "dish": {
+                "name": "Блюдо 3.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "status": "CREATED",
+          "total": "1473.00",
+          "customerName": "Клиент 11",
+          "restaurant": {
+            "name": "Лапша и рис"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "225.50",
+              "dish": {
+                "name": "Блюдо 3.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "240.50",
+              "dish": {
+                "name": "Блюдо 3.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "255.50",
+              "dish": {
+                "name": "Блюдо 3.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "status": "CANCELLED",
+          "total": "646.50",
+          "customerName": "Клиент 10",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "status": "DELIVERED",
+          "total": "205.50",
+          "customerName": "Клиент 9",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "status": "READY",
+          "total": "2355.00",
+          "customerName": "Клиент 8",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "250.50",
+              "dish": {
+                "name": "Блюдо 2.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "status": "ACCEPTED",
+          "total": "1353.00",
+          "customerName": "Клиент 7",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "235.50",
+              "dish": {
+                "name": "Блюдо 2.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "status": "CREATED",
+          "total": "646.50",
+          "customerName": "Клиент 6",
+          "restaurant": {
+            "name": "Пицца у дома"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "205.50",
+              "dish": {
+                "name": "Блюдо 2.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "220.50",
+              "dish": {
+                "name": "Блюдо 2.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "status": "CANCELLED",
+          "total": "185.50",
+          "customerName": "Клиент 5",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "status": "DELIVERED",
+          "total": "2155.00",
+          "customerName": "Клиент 4",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            },
+            {
+              "quantity": 4,
+              "price": "230.50",
+              "dish": {
+                "name": "Блюдо 1.4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "status": "READY",
+          "total": "1233.00",
+          "customerName": "Клиент 3",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            },
+            {
+              "quantity": 3,
+              "price": "215.50",
+              "dish": {
+                "name": "Блюдо 1.3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "status": "ACCEPTED",
+          "total": "586.50",
+          "customerName": "Клиент 2",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            },
+            {
+              "quantity": 2,
+              "price": "200.50",
+              "dish": {
+                "name": "Блюдо 1.2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "status": "CREATED",
+          "total": "185.50",
+          "customerName": "Клиент 1",
+          "restaurant": {
+            "name": "Сибирская кухня"
+          },
+          "items": [
+            {
+              "quantity": 1,
+              "price": "185.50",
+              "dish": {
+                "name": "Блюдо 1.1"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
