@@ -1,0 +1,247 @@
+{
+  "mode": "local",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "postgres_version",
+      "value": "16.16 (Debian 16.16-1.pgdg13+1)"
+    },
+    {
+      "check": "initial_pool",
+      "value": [
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5001
+        },
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5002
+        },
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5003
+        }
+      ]
+    },
+    {
+      "check": "round_robin_9",
+      "value": [
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3"
+      ]
+    },
+    {
+      "check": "pool_api",
+      "value": [
+        "POST 201",
+        "DELETE 204"
+      ]
+    },
+    {
+      "check": "pool_after_stop",
+      "value": [
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5001
+        },
+        {
+          "available": false,
+          "host": "127.0.0.1",
+          "port": 5002
+        },
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5003
+        }
+      ]
+    },
+    {
+      "check": "requests_after_stop",
+      "value": [
+        "instance-3",
+        "instance-1",
+        "instance-3",
+        "instance-1",
+        "instance-3",
+        "instance-1"
+      ]
+    },
+    {
+      "check": "pool_after_restore",
+      "value": [
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5001
+        },
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5002
+        },
+        {
+          "available": true,
+          "host": "127.0.0.1",
+          "port": 5003
+        }
+      ]
+    },
+    {
+      "check": "requests_after_restore",
+      "value": [
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3"
+      ]
+    },
+    {
+      "check": "memory_counter",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 10
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 10
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 10
+        }
+      ]
+    },
+    {
+      "check": "postgres_counter",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 30
+        }
+      ]
+    },
+    {
+      "check": "counter_after_restart",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 30
+        }
+      ]
+    },
+    {
+      "check": "job_runs_12_slots",
+      "value": [
+        {
+          "slot": 1796727500,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:58:20.054882+00"
+        },
+        {
+          "slot": 1796727510,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:58:30.054107+00"
+        },
+        {
+          "slot": 1796727520,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:58:40.054468+00"
+        },
+        {
+          "slot": 1796727530,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:58:50.045389+00"
+        },
+        {
+          "slot": 1796727540,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:59:00.049915+00"
+        },
+        {
+          "slot": 1796727550,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:59:10.059234+00"
+        },
+        {
+          "slot": 1796727560,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:59:20.04547+00"
+        },
+        {
+          "slot": 1796727570,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:59:30.047397+00"
+        },
+        {
+          "slot": 1796727580,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 10:59:40.049373+00"
+        },
+        {
+          "slot": 1796727590,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:59:50.048968+00"
+        },
+        {
+          "slot": 1796727600,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 11:00:00.050347+00"
+        },
+        {
+          "slot": 1796727610,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 11:00:10.054807+00"
+        }
+      ]
+    },
+    {
+      "check": "job_failover",
+      "value": {
+        "stopped": "instance-1",
+        "runs": [
+          {
+            "slot": 1796727630,
+            "instance_id": "instance-2",
+            "started_at": "2026-12-08 11:00:30.051078+00"
+          },
+          {
+            "slot": 1796727640,
+            "instance_id": "instance-3",
+            "started_at": "2026-12-08 11:00:40.041118+00"
+          }
+        ]
+      }
+    }
+  ]
+}

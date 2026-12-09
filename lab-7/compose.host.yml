@@ -1,0 +1,6 @@
+# Дополнение только для локального прогона. Flask на хосте подключается к БД
+# через loopback. Основной Compose-файл не публикует порт PostgreSQL.
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5432}:5432"

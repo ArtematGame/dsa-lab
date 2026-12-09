@@ -1,0 +1,251 @@
+{
+  "mode": "compose",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "published_ports",
+      "value": "NAME                      IMAGE                                                                     COMMAND                  SERVICE    CREATED         STATUS                   PORTS\nlab7-compose-balancer-1   sha256:74e2b7a97d48ebdd1faa37d3b555a8cd8b784f6d22ba3c4e7647fd468e90c6d3   \"python balancer.py\"     balancer   4 minutes ago   Up 2 seconds             127.0.0.1:8000->8000/tcp\nlab7-compose-postgres-1   postgres:16                                                               \"docker-entrypoint.s…\"   postgres   4 minutes ago   Up 7 seconds (healthy)   5432/tcp\nlab7-compose-service1-1   lab7-service:local                                                        \"python service.py\"      service1   8 seconds ago   Up 3 seconds             \nlab7-compose-service2-1   lab7-service:local                                                        \"python service.py\"      service2   8 seconds ago   Up 4 seconds             \nlab7-compose-service3-1   lab7-service:local                                                        \"python service.py\"      service3   8 seconds ago   Up 2 seconds"
+    },
+    {
+      "check": "postgres_version",
+      "value": "16.16 (Debian 16.16-1.pgdg13+1)"
+    },
+    {
+      "check": "initial_pool",
+      "value": [
+        {
+          "available": true,
+          "host": "service1",
+          "port": 5000
+        },
+        {
+          "available": true,
+          "host": "service2",
+          "port": 5000
+        },
+        {
+          "available": true,
+          "host": "service3",
+          "port": 5000
+        }
+      ]
+    },
+    {
+      "check": "round_robin_9",
+      "value": [
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3"
+      ]
+    },
+    {
+      "check": "pool_api",
+      "value": [
+        "POST 201",
+        "DELETE 204"
+      ]
+    },
+    {
+      "check": "pool_after_stop",
+      "value": [
+        {
+          "available": true,
+          "host": "service1",
+          "port": 5000
+        },
+        {
+          "available": false,
+          "host": "service2",
+          "port": 5000
+        },
+        {
+          "available": true,
+          "host": "service3",
+          "port": 5000
+        }
+      ]
+    },
+    {
+      "check": "requests_after_stop",
+      "value": [
+        "instance-3",
+        "instance-1",
+        "instance-3",
+        "instance-1",
+        "instance-3",
+        "instance-1"
+      ]
+    },
+    {
+      "check": "pool_after_restore",
+      "value": [
+        {
+          "available": true,
+          "host": "service1",
+          "port": 5000
+        },
+        {
+          "available": true,
+          "host": "service2",
+          "port": 5000
+        },
+        {
+          "available": true,
+          "host": "service3",
+          "port": 5000
+        }
+      ]
+    },
+    {
+      "check": "requests_after_restore",
+      "value": [
+        "instance-1",
+        "instance-2",
+        "instance-3",
+        "instance-1",
+        "instance-2",
+        "instance-3"
+      ]
+    },
+    {
+      "check": "memory_counter",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 10
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 10
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 10
+        }
+      ]
+    },
+    {
+      "check": "postgres_counter",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 30
+        }
+      ]
+    },
+    {
+      "check": "counter_after_restart",
+      "value": [
+        {
+          "instance_id": "instance-1",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-2",
+          "visits": 30
+        },
+        {
+          "instance_id": "instance-3",
+          "visits": 30
+        }
+      ]
+    },
+    {
+      "check": "job_runs_12_slots",
+      "value": [
+        {
+          "slot": 1796727510,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:58:30.036941+00"
+        },
+        {
+          "slot": 1796727520,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:58:40.032458+00"
+        },
+        {
+          "slot": 1796727530,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:58:50.029002+00"
+        },
+        {
+          "slot": 1796727540,
+          "instance_id": "instance-3",
+          "started_at": "2026-12-08 10:59:00.035644+00"
+        },
+        {
+          "slot": 1796727550,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 10:59:10.03379+00"
+        },
+        {
+          "slot": 1796727560,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 10:59:20.029405+00"
+        },
+        {
+          "slot": 1796727570,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 10:59:30.027841+00"
+        },
+        {
+          "slot": 1796727580,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:59:40.0299+00"
+        },
+        {
+          "slot": 1796727590,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 10:59:50.030427+00"
+        },
+        {
+          "slot": 1796727600,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 11:00:00.030749+00"
+        },
+        {
+          "slot": 1796727610,
+          "instance_id": "instance-2",
+          "started_at": "2026-12-08 11:00:10.032911+00"
+        },
+        {
+          "slot": 1796727620,
+          "instance_id": "instance-1",
+          "started_at": "2026-12-08 11:00:20.028159+00"
+        }
+      ]
+    },
+    {
+      "check": "job_failover",
+      "value": {
+        "stopped": "instance-1",
+        "runs": [
+          {
+            "slot": 1796727640,
+            "instance_id": "instance-3",
+            "started_at": "2026-12-08 11:00:40.026323+00"
+          },
+          {
+            "slot": 1796727650,
+            "instance_id": "instance-2",
+            "started_at": "2026-12-08 11:00:50.028157+00"
+          }
+        ]
+      }
+    }
+  ]
+}

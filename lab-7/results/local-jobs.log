@@ -1,0 +1,51 @@
+[2026-12-08 17:58:00,072] INFO in service: instance-1: slot 1796727480 skipped (lock busy)
+[2026-12-08 17:58:00,073] INFO in service: instance-3: slot 1796727480 skipped (lock busy)
+[2026-12-08 17:58:00,089] INFO in service: instance-2: slot 1796727480 committed, visits=30
+[2026-12-08 17:58:10,047] INFO in service: instance-3: slot 1796727490 skipped (lock busy)
+[2026-12-08 17:58:10,047] INFO in service: instance-1: slot 1796727490 skipped (lock busy)
+[2026-12-08 17:58:10,061] INFO in service: instance-2: slot 1796727490 committed, visits=30
+[2026-12-08 17:58:20,047] INFO in service: instance-2: slot 1796727500 skipped (lock busy)
+[2026-12-08 17:58:20,049] INFO in service: instance-1: slot 1796727500 skipped (lock busy)
+[2026-12-08 17:58:20,061] INFO in service: instance-3: slot 1796727500 committed, visits=30
+[2026-12-08 17:58:30,046] INFO in service: instance-2: slot 1796727510 skipped (lock busy)
+[2026-12-08 17:58:30,048] INFO in service: instance-3: slot 1796727510 skipped (lock busy)
+[2026-12-08 17:58:30,069] INFO in service: instance-1: slot 1796727510 committed, visits=30
+[2026-12-08 17:58:40,046] INFO in service: instance-2: slot 1796727520 skipped (lock busy)
+[2026-12-08 17:58:40,056] INFO in service: instance-1: slot 1796727520 skipped (lock busy)
+[2026-12-08 17:58:40,059] INFO in service: instance-3: slot 1796727520 committed, visits=30
+[2026-12-08 17:58:50,039] INFO in service: instance-3: slot 1796727530 skipped (lock busy)
+[2026-12-08 17:58:50,041] INFO in service: instance-2: slot 1796727530 skipped (lock busy)
+[2026-12-08 17:58:50,050] INFO in service: instance-1: slot 1796727530 committed, visits=30
+[2026-12-08 17:59:00,041] INFO in service: instance-3: slot 1796727540 skipped (lock busy)
+[2026-12-08 17:59:00,049] INFO in service: instance-2: slot 1796727540 skipped (lock busy)
+[2026-12-08 17:59:00,055] INFO in service: instance-1: slot 1796727540 committed, visits=30
+[2026-12-08 17:59:10,048] INFO in service: instance-2: slot 1796727550 skipped (lock busy)
+[2026-12-08 17:59:10,048] INFO in service: instance-1: slot 1796727550 skipped (lock busy)
+[2026-12-08 17:59:10,062] INFO in service: instance-3: slot 1796727550 committed, visits=30
+[2026-12-08 17:59:20,038] INFO in service: instance-3: slot 1796727560 skipped (lock busy)
+[2026-12-08 17:59:20,041] INFO in service: instance-2: slot 1796727560 skipped (lock busy)
+[2026-12-08 17:59:20,050] INFO in service: instance-1: slot 1796727560 committed, visits=30
+[2026-12-08 17:59:30,040] INFO in service: instance-3: slot 1796727570 skipped (lock busy)
+[2026-12-08 17:59:30,040] INFO in service: instance-2: slot 1796727570 skipped (lock busy)
+[2026-12-08 17:59:30,051] INFO in service: instance-1: slot 1796727570 committed, visits=30
+[2026-12-08 17:59:40,041] INFO in service: instance-3: slot 1796727580 skipped (lock busy)
+[2026-12-08 17:59:40,043] INFO in service: instance-1: slot 1796727580 skipped (lock busy)
+[2026-12-08 17:59:40,052] INFO in service: instance-2: slot 1796727580 committed, visits=30
+[2026-12-08 17:59:50,042] INFO in service: instance-2: slot 1796727590 skipped (lock busy)
+[2026-12-08 17:59:50,042] INFO in service: instance-1: slot 1796727590 skipped (lock busy)
+[2026-12-08 17:59:50,053] INFO in service: instance-3: slot 1796727590 committed, visits=30
+[2026-12-08 18:00:00,044] INFO in service: instance-3: slot 1796727600 skipped (lock busy)
+[2026-12-08 18:00:00,044] INFO in service: instance-2: slot 1796727600 skipped (lock busy)
+[2026-12-08 18:00:00,054] INFO in service: instance-1: slot 1796727600 committed, visits=30
+[2026-12-08 18:00:10,045] INFO in service: instance-1: slot 1796727610 skipped (lock busy)
+[2026-12-08 18:00:10,045] INFO in service: instance-3: slot 1796727610 skipped (lock busy)
+[2026-12-08 18:00:10,058] INFO in service: instance-2: slot 1796727610 committed, visits=30
+[2026-12-08 18:00:20,039] INFO in service: instance-2: slot 1796727620 skipped (lock busy)
+[2026-12-08 18:00:20,040] INFO in service: instance-3: slot 1796727620 skipped (lock busy)
+[2026-12-08 18:00:20,050] INFO in service: instance-1: slot 1796727620 committed, visits=30
+[2026-12-08 18:00:30,047] INFO in service: instance-3: slot 1796727630 skipped (lock busy)
+[2026-12-08 18:00:30,056] INFO in service: instance-2: slot 1796727630 committed, visits=30
+[2026-12-08 18:00:40,034] INFO in service: instance-2: slot 1796727640 skipped (lock busy)
+[2026-12-08 18:00:40,044] INFO in service: instance-3: slot 1796727640 committed, visits=30
+[2026-12-08 18:00:50,038] INFO in service: instance-3: slot 1796727650 skipped (lock busy)
+[2026-12-08 18:00:50,049] INFO in service: instance-2: slot 1796727650 committed, visits=30

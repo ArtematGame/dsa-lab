@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1
+COPY requirements-balancer.txt .
+RUN pip install --no-cache-dir -r requirements-balancer.txt
+COPY balancer.py .
+# Прямой запуск Python позволяет контейнеру доставлять сигналы процессу без оболочки.
+CMD ["python", "balancer.py"]
