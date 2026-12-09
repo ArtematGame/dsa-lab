@@ -4,5 +4,5 @@ ENV PYTHONUNBUFFERED=1
 COPY requirements-balancer.txt .
 RUN pip install --no-cache-dir -r requirements-balancer.txt
 COPY balancer.py .
-# Прямой запуск Python позволяет контейнеру доставлять сигналы процессу без оболочки.
+# Запускаем Python напрямую, чтобы он получал сигнал остановки от Docker
 CMD ["python", "balancer.py"]

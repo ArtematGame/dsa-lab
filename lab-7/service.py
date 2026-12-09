@@ -1,5 +1,4 @@
-# Сервис Flask: обслуживает /visits и участвует в выборе исполнителя фоновой задачи.
-
+import logging
 import os
 import threading
 import time
@@ -8,123 +7,145 @@ import psycopg
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
-# INSTANCE_ID различает копии сервиса. PORT задаёт порт, COUNTER_MODE выбирает хранилище.
+# INSTANCE_ID различает копии сервиса, PORT задаёт порт, COUNTER_MODE выбирает хранилище
 INSTANCE_ID = os.environ.get("INSTANCE_ID", "instance-1")
+# Числа из окружения приходят строками Flask получает порт как целое число
 PORT = int(os.environ.get("PORT", "5001"))
+# В Compose все три экземпляра используют одну строку подключения и видят общий счётчик
 DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql://lab:lab@127.0.0.1:5432/lab7")
-MODE = os.environ.get("COUNTER_MODE", "postgres")
-JOBS = os.environ.get("JOBS_ENABLED", "1") == "1"
+COUNTER_MODE = os.environ.get("COUNTER_MODE", "postgres")
+JOBS_ENABLED = os.environ.get("JOBS_ENABLED", "1") == "1"
+# Ключ идентифицирует задачу в PostgreSQL, INTERVAL задаёт длину одного слота в секундах
 JOB_KEY = 7001
 INTERVAL = 10
 visits = 0
 counter_lock = threading.Lock()
+READ_VISITS = "SELECT value FROM counters WHERE name = 'visits'"
+INCREMENT_VISITS = "UPDATE counters SET value = value + 1 WHERE name = 'visits' RETURNING value"
 
-if MODE not in {"memory", "postgres"}:
+if COUNTER_MODE not in {"memory", "postgres"}:
     raise ValueError("COUNTER_MODE must be memory or postgres")
 
 
-# Открываем отдельное соединение на операцию. При выходе из with
-# psycopg фиксирует транзакцию или откатывает её при исключении, затем закрывает соединение.
+# Открываем соединение с базой, первый SQL-запрос начинает транзакцию
+# COMMIT сохраняет изменения, ROLLBACK отменяет их
 def connect():
+    # Ждём подключения к базе до трёх секунд
     return psycopg.connect(DATABASE_URL, connect_timeout=3)
 
 
-# В режиме PostgreSQL доступность Flask зависит и от возможности прочитать
-# счётчик. Ответ 503 даёт балансировщику основание убрать экземпляр из ротации.
+# Пробуем прочитать счётчик из базы
+# Ответ 503 сообщает балансировщику, что экземпляру пока нельзя отправлять запросы
 @app.get("/health")
 def health():
-    if MODE == "postgres":
+    if COUNTER_MODE == "postgres":
         try:
             with connect() as db:
-                db.execute("SELECT value FROM counters WHERE name = 'visits'").fetchone()
+                # Пробное чтение проверяет доступность БД и таблицы
+                row = db.execute(READ_VISITS).fetchone()
+                if row is None:
+                    return jsonify(status="unavailable", instance_id=INSTANCE_ID), 503
         except psycopg.Error:
             return jsonify(status="unavailable", instance_id=INSTANCE_ID), 503
     return jsonify(status="ok", instance_id=INSTANCE_ID)
 
 
-# Диагностический маршрут позволяет увидеть выбор балансировщика, не меняя счётчик.
+# маршрут позволяет увидеть выбор балансировщика, не меняя счётчик
 @app.get("/process")
 def process():
     return jsonify(instance_id=INSTANCE_ID)
 
 
+def memory_counter(increment):
+    global visits
+    # У каждого процесса свой счётчик
+    # Мьютекс даёт менять это число только одному потоку за раз
+    with counter_lock:
+        if increment:
+            visits += 1
+        return visits
+
+
+def postgres_counter(increment):
+    # GET читает число, POST прибавляет единицу и сразу получает результат через RETURNING
+    # Если два POST пришли вместе, база выполнит прибавления по очереди
+    query = INCREMENT_VISITS if increment else READ_VISITS
+    with connect() as db:
+        row = db.execute(query).fetchone()
+        if row is None:
+            raise psycopg.Error("Missing visits counter")
+        # fetchone возвращает строку вроде (8,), из неё берём число 8
+        return row[0]
+
+
 @app.route("/visits", methods=["GET", "POST"])
 def visit():
-    global visits
+    # Выбираем, где взять число — из памяти процесса или из общей базы
     increment = request.method == "POST"
-    if MODE == "memory":
-        # Flask может обслуживать несколько запросов потоками одного процесса.
-        # Мьютекс защищает локальное чтение и приращение. Между процессами память отдельная.
-        with counter_lock:
-            if increment:
-                visits += 1
-            value = visits
+    if COUNTER_MODE == "memory":
+        value = memory_counter(increment)
     else:
         try:
-            with connect() as db:
-                if increment:
-                    # PostgreSQL сам сериализует изменения одной строки. Приращение и
-                    # получение итогового значения идут одним UPDATE … RETURNING, без отдельного SELECT.
-                    value, = db.execute(
-                        "UPDATE counters SET value = value + 1 WHERE name = 'visits' RETURNING value"
-                    ).fetchone()
-                else:
-                    value, = db.execute(
-                        "SELECT value FROM counters WHERE name = 'visits'"
-                    ).fetchone()
+            value = postgres_counter(increment)
         except psycopg.Error:
             app.logger.exception("Counter query failed")
             return jsonify(error="database unavailable", instance_id=INSTANCE_ID), 503
+    # При POST с PostgreSQL к этому моменту база уже сохранила новое число
     return jsonify(instance_id=INSTANCE_ID, visits=value)
 
 
 def run_job(slot):
+    # Держим блокировку, пока проверяем интервал и сохраняем запись
+    # База сама отпустит её при сохранении или отмене изменений
     with connect() as db:
-        # Ключ 7001 общий для трёх экземпляров. Функция сразу возвращает false,
-        # если право выполнения уже занято. PostgreSQL освобождает его при завершении транзакции.
-        locked, = db.execute("SELECT pg_try_advisory_xact_lock(%s::bigint)", (JOB_KEY,)).fetchone()
-        if not locked:
+        # Все экземпляры просят одну блокировку с ключом 7001
+        # Драйвер подставит JOB_KEY вместо %s
+        lock_result = db.execute(
+            "SELECT pg_try_advisory_xact_lock(%s::bigint)", (JOB_KEY,)
+        ).fetchone()
+        if not lock_result[0]:
             app.logger.info("%s: slot %s skipped (lock busy)", INSTANCE_ID, slot)
             return
-        # Транзакция другого экземпляра могла успеть завершиться и отпустить блокировку.
-        # Поэтому проверяем запись интервала под блокировкой. PRIMARY KEY дополнительно защищает slot.
-        if db.execute("SELECT 1 FROM job_runs WHERE slot = %s", (slot,)).fetchone():
+
+        # Другой экземпляр мог уже закончить задачу и отпустить блокировку
+        # Поэтому проверяем запись за этот интервал: (1,) — есть, None — пока нет
+        completed = db.execute("SELECT 1 FROM job_runs WHERE slot = %s", (slot,)).fetchone()
+        if completed is not None:
             app.logger.info("%s: slot %s skipped (already completed)", INSTANCE_ID, slot)
             return
-        # Сама задача считывает общий счётчик. Запись об исполнении фиксируется
-        # в той же транзакции. Сообщение committed выводится после успешного выхода из with.
-        value, = db.execute("SELECT value FROM counters WHERE name = 'visits'").fetchone()
+
+        # Читаем число посещений для лога, в job_runs записываем интервал и имя исполнителя
+        value = db.execute(READ_VISITS).fetchone()[0]
         db.execute("INSERT INTO job_runs (slot, instance_id) VALUES (%s, %s)", (slot, INSTANCE_ID))
+    # Сообщаем об успехе только после фиксации INSERT
     app.logger.info("%s: slot %s committed, visits=%s", INSTANCE_ID, slot, value)
 
 
 def job_loop():
-    # Интервалы привязаны к границам Unix-времени. Даже при старте
-    # контейнеров в разные моменты они конкурируют за один и тот же slot.
+    # Все экземпляры используют одни и те же границы: 0, 10, 20 секунд и так далее
+    # slot — время начала такого интервала
     slot = (int(time.time()) // INTERVAL + 1) * INTERVAL
     while True:
         now = time.time()
         remaining = slot - now
         if remaining > 0:
-            # После сна заново сверяем время. При раннем пробуждении поток ждёт
-            # остаток интервала, чтобы попытка не попала в предыдущий slot.
+            # Если проснулись раньше границы, ждём остаток и проверяем часы снова
             time.sleep(remaining)
             continue
 
-        # При позднем пробуждении берём текущий интервал. Старые интервалы не воспроизводятся.
+        # При позднем пробуждении берём текущий интервал
         slot = int(now) // INTERVAL * INTERVAL
         try:
             run_job(slot)
         except psycopg.Error:
             app.logger.exception("Job transaction failed")
+        # После попытки ждём следующей границы, даже если блокировку взял кто-то другой
         slot += INTERVAL
 
 if __name__ == "__main__":
-    import logging
-
     app.logger.setLevel(logging.INFO)
-    # Фоновый поток завершается вместе с процессом. Отключённый reloader
-    # исключает повторный запуск потока дочерним процессом Flask.
-    if JOBS:
+    # Фоновый поток завершается вместе с процессом 
+    # Отключённый reloader исключает повторный запуск потока дочерним процессом Flask
+    if JOBS_ENABLED:
         threading.Thread(target=job_loop, daemon=True).start()
     app.run(host="0.0.0.0", port=PORT, debug=False, use_reloader=False)
