@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+rule_files: [alerts.yml]
+# Указываем адрес приложения внутри сети Docker
+scrape_configs:
+  - job_name: app
+    static_configs:
+      - targets: ["app:8000"]

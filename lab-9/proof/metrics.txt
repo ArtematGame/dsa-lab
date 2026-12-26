@@ -1,0 +1,99 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 7450.0
+python_gc_objects_collected_total{generation="1"} 919.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 114.0
+python_gc_collections_total{generation="1"} 10.0
+python_gc_collections_total{generation="2"} 0.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="16",version="3.12.16"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 5.8384384e+07
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 4.8611328e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79826763325e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 0.83
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 10.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP http_requests_total HTTP responses
+# TYPE http_requests_total counter
+http_requests_total{method="POST",path="/orders",status="201"} 35.0
+http_requests_total{method="POST",path="/orders/{order_id}/complete",status="200"} 21.0
+http_requests_total{method="POST",path="/orders/{order_id}/complete",status="409"} 7.0
+http_requests_total{method="POST",path="/orders/{order_id}/complete",status="404"} 7.0
+http_requests_total{method="POST",path="/orders",status="422"} 21.0
+# HELP http_requests_created HTTP responses
+# TYPE http_requests_created gauge
+http_requests_created{method="POST",path="/orders",status="201"} 1.7982676579162521e+09
+http_requests_created{method="POST",path="/orders/{order_id}/complete",status="200"} 1.798267658761162e+09
+http_requests_created{method="POST",path="/orders/{order_id}/complete",status="409"} 1.7982676587883124e+09
+http_requests_created{method="POST",path="/orders/{order_id}/complete",status="404"} 1.7982676587915907e+09
+http_requests_created{method="POST",path="/orders",status="422"} 1.7982676588138797e+09
+# HELP http_request_duration_seconds Response time
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.005",method="POST",path="/orders"} 21.0
+http_request_duration_seconds_bucket{le="0.01",method="POST",path="/orders"} 21.0
+http_request_duration_seconds_bucket{le="0.05",method="POST",path="/orders"} 21.0
+http_request_duration_seconds_bucket{le="0.1",method="POST",path="/orders"} 21.0
+http_request_duration_seconds_bucket{le="0.2",method="POST",path="/orders"} 21.0
+http_request_duration_seconds_bucket{le="0.21",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="0.22",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="0.25",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="0.5",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="1.0",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="2.0",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="5.0",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/orders"} 56.0
+http_request_duration_seconds_count{method="POST",path="/orders"} 56.0
+http_request_duration_seconds_sum{method="POST",path="/orders"} 7.067809176999958
+http_request_duration_seconds_bucket{le="0.005",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.01",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.05",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.1",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.2",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.21",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.22",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.25",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="0.5",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="1.0",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="2.0",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="5.0",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_count{method="POST",path="/orders/{order_id}/complete"} 35.0
+http_request_duration_seconds_sum{method="POST",path="/orders/{order_id}/complete"} 0.012105773000001818
+# HELP http_request_duration_seconds_created Response time
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{method="POST",path="/orders"} 1.7982676579162784e+09
+http_request_duration_seconds_created{method="POST",path="/orders/{order_id}/complete"} 1.7982676587611969e+09
+# HELP orders_created_total Paid orders
+# TYPE orders_created_total counter
+orders_created_total{drink="espresso"} 14.0
+orders_created_total{drink="tea"} 14.0
+orders_created_total{drink="cappuccino"} 7.0
+# HELP orders_created_created Paid orders
+# TYPE orders_created_created gauge
+orders_created_created{drink="espresso"} 1.7982676579158611e+09
+orders_created_created{drink="tea"} 1.7982676581203964e+09
+orders_created_created{drink="cappuccino"} 1.798267658349271e+09
+# HELP orders_in_progress Orders being prepared
+# TYPE orders_in_progress gauge
+orders_in_progress 14.0

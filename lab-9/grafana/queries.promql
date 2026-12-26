@@ -1,0 +1,12 @@
+# Считаем запросы в секунду по маршрутам
+sum by (path) (rate(http_requests_total{job="app"}[1m]))
+
+# Вычисляем процент ответов с кодами 5xx
+100 * ((sum(increase(http_requests_total{job="app",status=~"5.."}[1m]))
+        or vector(0)) /
+       clamp_min(sum(increase(http_requests_total{job="app"}[1m])), 1))
+
+# Оцениваем 95-й процентиль времени создания заказа
+histogram_quantile(0.95,
+  sum by (le) (rate(http_request_duration_seconds_bucket
+    {job="app",method="POST",path="/orders"}[1m])))

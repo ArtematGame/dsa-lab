@@ -1,0 +1,98 @@
+200 /health {"status":"ok"}
+201 /orders {"id":"f4edf5ca-d8fe-45fa-8cf2-24e8e10ab33c","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"f6727097-37cc-4968-b751-382036ef2ee2","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"36184db4-e51c-44c6-83ac-fca897c94046","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"cc976f70-5df8-4648-9324-5168ac000018","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"b5ec723e-dd8b-4bd7-9581-16dbe67e1353","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/f4edf5ca-d8fe-45fa-8cf2-24e8e10ab33c/complete {"id":"f4edf5ca-d8fe-45fa-8cf2-24e8e10ab33c","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/f6727097-37cc-4968-b751-382036ef2ee2/complete {"id":"f6727097-37cc-4968-b751-382036ef2ee2","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/36184db4-e51c-44c6-83ac-fca897c94046/complete {"id":"36184db4-e51c-44c6-83ac-fca897c94046","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/f4edf5ca-d8fe-45fa-8cf2-24e8e10ab33c/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"05418b50-10d8-4d98-98b6-79575d540cbb","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"34ffaa9d-deb1-4127-be93-8e5a04b2ab6c","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"bbaa4da5-aed8-436b-993e-4c04f33647f6","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"a1025b1b-b5c3-49a0-ae1b-e762e4830190","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"ccf86cd7-0cdc-4b18-8e7d-fbaa19a0cb06","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/05418b50-10d8-4d98-98b6-79575d540cbb/complete {"id":"05418b50-10d8-4d98-98b6-79575d540cbb","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/34ffaa9d-deb1-4127-be93-8e5a04b2ab6c/complete {"id":"34ffaa9d-deb1-4127-be93-8e5a04b2ab6c","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/bbaa4da5-aed8-436b-993e-4c04f33647f6/complete {"id":"bbaa4da5-aed8-436b-993e-4c04f33647f6","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/05418b50-10d8-4d98-98b6-79575d540cbb/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"95f2968c-f873-456f-8a3b-5c851fc27baf","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"c908e238-e854-4c3c-ada8-07ae41d10e65","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"512da292-6c62-4a8d-8eb5-2e16c41ff28c","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"42868806-714a-4ba0-82a4-95715a5db108","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"412c91ee-a0e1-4338-bfa5-99f1a9b2aaff","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/95f2968c-f873-456f-8a3b-5c851fc27baf/complete {"id":"95f2968c-f873-456f-8a3b-5c851fc27baf","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/c908e238-e854-4c3c-ada8-07ae41d10e65/complete {"id":"c908e238-e854-4c3c-ada8-07ae41d10e65","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/512da292-6c62-4a8d-8eb5-2e16c41ff28c/complete {"id":"512da292-6c62-4a8d-8eb5-2e16c41ff28c","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/95f2968c-f873-456f-8a3b-5c851fc27baf/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"ba17906d-dd59-4de5-ad29-401fb497806c","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"0d44c6be-d394-43af-8a3f-4a605e73a251","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"a87a16bc-e049-4f58-b533-792ee13856e5","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"9844ad38-8f9d-4802-bb14-6c84a2428eaa","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"dda1f125-99d5-4ea2-aaf8-f7de2fa7ec2a","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/ba17906d-dd59-4de5-ad29-401fb497806c/complete {"id":"ba17906d-dd59-4de5-ad29-401fb497806c","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/0d44c6be-d394-43af-8a3f-4a605e73a251/complete {"id":"0d44c6be-d394-43af-8a3f-4a605e73a251","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/a87a16bc-e049-4f58-b533-792ee13856e5/complete {"id":"a87a16bc-e049-4f58-b533-792ee13856e5","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/ba17906d-dd59-4de5-ad29-401fb497806c/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"3815c6fd-61bf-481d-993c-2e20fc379385","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"874683b2-87a1-491b-9230-bb6a5df8754b","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"5dc729e7-3e9a-484f-8dae-fea851d2aad8","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"dea1bf0e-83e9-42b9-997e-720a742f5c7b","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"216615de-2ea5-4830-b06e-66fb5c2f1a55","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/3815c6fd-61bf-481d-993c-2e20fc379385/complete {"id":"3815c6fd-61bf-481d-993c-2e20fc379385","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/874683b2-87a1-491b-9230-bb6a5df8754b/complete {"id":"874683b2-87a1-491b-9230-bb6a5df8754b","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/5dc729e7-3e9a-484f-8dae-fea851d2aad8/complete {"id":"5dc729e7-3e9a-484f-8dae-fea851d2aad8","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/3815c6fd-61bf-481d-993c-2e20fc379385/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"e8395555-3740-469e-859c-6f3ce99de1fb","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"b84b245d-fb40-4b94-8b40-5ce9813b11a9","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"8e463d04-79a0-43dd-aefa-8bf3d9be1e0a","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"4a016a48-9f07-4829-9dec-f45806f5e584","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"63c63634-ba69-49c5-ab75-ad7c28110105","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/e8395555-3740-469e-859c-6f3ce99de1fb/complete {"id":"e8395555-3740-469e-859c-6f3ce99de1fb","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/b84b245d-fb40-4b94-8b40-5ce9813b11a9/complete {"id":"b84b245d-fb40-4b94-8b40-5ce9813b11a9","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/8e463d04-79a0-43dd-aefa-8bf3d9be1e0a/complete {"id":"8e463d04-79a0-43dd-aefa-8bf3d9be1e0a","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/e8395555-3740-469e-859c-6f3ce99de1fb/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}
+200 /health {"status":"ok"}
+201 /orders {"id":"5eafdd1f-7639-4b3f-ba0f-248a874e8802","drink":"espresso","quantity":1,"total":150,"status":"in_progress"}
+201 /orders {"id":"8d1b9549-7154-464e-82e6-74bc202cf79e","drink":"tea","quantity":10,"total":1200,"status":"in_progress"}
+201 /orders {"id":"3d4b9f89-d102-422c-84db-715fdd78dc5c","drink":"cappuccino","quantity":2,"total":440,"status":"in_progress"}
+201 /orders {"id":"fc4853d1-3eb2-4196-9522-48c260f53e05","drink":"tea","quantity":1,"total":120,"status":"in_progress"}
+201 /orders {"id":"f71809ac-8b41-4aab-aad1-efcb3fc85399","drink":"espresso","quantity":3,"total":450,"status":"in_progress"}
+200 /orders/5eafdd1f-7639-4b3f-ba0f-248a874e8802/complete {"id":"5eafdd1f-7639-4b3f-ba0f-248a874e8802","drink":"espresso","quantity":1,"total":150,"status":"completed"}
+200 /orders/8d1b9549-7154-464e-82e6-74bc202cf79e/complete {"id":"8d1b9549-7154-464e-82e6-74bc202cf79e","drink":"tea","quantity":10,"total":1200,"status":"completed"}
+200 /orders/3d4b9f89-d102-422c-84db-715fdd78dc5c/complete {"id":"3d4b9f89-d102-422c-84db-715fdd78dc5c","drink":"cappuccino","quantity":2,"total":440,"status":"completed"}
+409 /orders/5eafdd1f-7639-4b3f-ba0f-248a874e8802/complete 
+404 /orders/missing/complete 
+422 /orders {'drink': 'tea', 'quantity': 0}
+422 /orders {'drink': 'tea', 'quantity': 11}
+422 /orders {'drink': 'milk', 'quantity': 1}

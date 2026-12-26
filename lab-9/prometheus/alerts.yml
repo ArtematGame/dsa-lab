@@ -1,0 +1,10 @@
+groups:
+  - name: availability
+    rules:
+      - alert: ServiceDown
+        # Проверяем недоступность сервиса в течение 30 секунд
+        expr: up{job="app"} == 0
+        for: 30s
+        labels: {severity: critical}
+        annotations:
+          summary: "Кофейня не отвечает более 30 секунд"

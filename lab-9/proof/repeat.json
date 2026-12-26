@@ -1,0 +1,14 @@
+{
+  "labels": {
+    "alertname": "ServiceDown",
+    "instance": "app:8000",
+    "job": "app",
+    "severity": "critical"
+  },
+  "annotations": {
+    "summary": "Кофейня не отвечает более 30 секунд"
+  },
+  "state": "firing",
+  "activeAt": "2026-12-26T06:51:04.112159049Z",
+  "value": "0e+00"
+}
